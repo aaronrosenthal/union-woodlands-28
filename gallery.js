@@ -1,7 +1,7 @@
 'use strict';
 const el = selector => document.querySelector(selector);
 const pad = n => String(n).padStart(2,'0');
-const images = collection.map((photo,i)=>({...photo,number:pad(i+1),file:'images/'+pad(i+1)}));
+const images = collection.map((photo,i)=>({...photo,number:pad(i+1)}));
 const dialog = el('dialog');
 let visible = images;
 let cursor = 0;
