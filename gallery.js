@@ -14,7 +14,7 @@ function show(n) {
   el('#legend').textContent = current.title;
   document.querySelectorAll('.count').forEach(c=>c.textContent=pad(cursor+1)+'  /  '+pad(visible.length));
   for (const image of [el('#photo'),el('#full')]) {
-    image.src = current.file+'.jpg';
+    image.src = current.file+'.jpg?v=32';
     image.alt = current.title+'. '+current.caption;
   }
 }
@@ -31,7 +31,7 @@ function filter(group){
     const thumb = new Image();
     thumb.loading='lazy';
     thumb.alt='';
-    thumb.src=item.file+'-sm.jpg';
+    thumb.src=item.file+'-sm.jpg?v=32';
     const meta=document.createElement('span');
     meta.className='meta';
     meta.textContent=item.number+'   /   '+item.room;

@@ -122,21 +122,14 @@ const collection = [
   "group": "Upstairs",
   "room": "Primary suite",
   "title": "The bedroom",
-  "caption": "White trim follows the tray ceiling above the bed.",
+  "caption": "A lilac quilt softens the dark wood of the king-size Thuma Classic Bed and Classic Headboard in Espresso.",
   "file": "images/18"
  },
  {
   "group": "Upstairs",
   "room": "Primary suite",
-  "title": "Espresso finish",
-  "caption": "A lilac quilt softens the dark wood of the king-size Thuma Classic Bed and its matching Classic Headboard.",
-  "file": "images/43"
- },
- {
-  "group": "Upstairs",
-  "room": "Primary suite",
   "title": "Tall panels",
-  "caption": "A framed wall changes the scale of the headboard.",
+  "caption": "Tall molding frames the artwork above the Espresso headboard.",
   "file": "images/19"
  },
  {
@@ -234,15 +227,8 @@ const collection = [
   "group": "Garden",
   "room": "Front garden",
   "title": "The front border",
-  "caption": "White roses and small conifers frame the entry.",
+  "caption": "A young tree stands to the left of the study. White roses follow the walk and pale brick reaches the eave above the single garage.",
   "file": "images/33"
- },
- {
-  "group": "Garden",
-  "room": "Front garden",
-  "title": "A young tree",
-  "caption": "One possible spot on the lawn leaves the study windows in view.",
-  "file": "images/44"
  },
  {
   "group": "Garden",
