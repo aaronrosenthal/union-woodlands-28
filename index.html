@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="An architectural rendering gallery of light-filled rooms, quiet details and seasonal planting ideas.">
+<meta name="theme-color" content="#f9f8f3">
+<title>House &amp; Garden · Design studies</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="gallery.css">
+<script src="collection.js" defer></script>
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<header><a href="#top" class="brand"><img src="mark.svg" width="42" height="42" alt="">House <i>&amp;</i> Garden</a>
+<a class="jump" href="#gallery">Browse all views &nbsp; ↓</a></header>
+<main id="top">
+<section aria-label="Featured rendering" class="feature">
+ <button id="stage" aria-label="Enlarge rendering"><img id="photo" src="images/01.jpg" fetchpriority="high" width="1536" height="1024" alt="The kitchen"><span aria-hidden="true">⤢</span></button>
+ <div class="story">
+ <div id="copy" aria-live="polite"><small id="area"></small><h1 id="title">The kitchen</h1><p id="caption"></p></div>
+ <div class="controls"><button class="back" aria-label="Previous view">←</button><span class="count"></span><button class="next" aria-label="Next view">→</button></div>
+ </div>
+</section>
+<section id="gallery" aria-label="Browse renderings">
+ <div class="bar"><h2>Collection</h2><nav aria-label="Filter collection"></nav></div>
+ <div id="grid"></div>
+</section>
+</main>
+<footer>Architectural studies &nbsp; / &nbsp; AI-generated renderings <a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Expanded rendering">
+ <button id="close" aria-label="Close">×</button>
+ <img alt="" id="full">
+ <div class="bottom"><span id="legend" aria-live="polite"></span>
+ <div class="controls"><button class="back" aria-label="Previous view">←</button><span class="count"></span><button class="next" aria-label="Next view">→</button></div></div>
+</dialog>
+<noscript>Enable JavaScript to browse the gallery.</noscript>
+</body>
+</html>
