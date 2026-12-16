@@ -1,296 +1,174 @@
 const collection = [
- {
-  "group": "Living",
-  "room": "Kitchen",
-  "title": "The kitchen",
-  "caption": "Glass-front cabinets run up to the crown. Three walnut stools line the quartz island.",
-  "file": "images/01"
- },
- {
-  "group": "Living",
-  "room": "Kitchen",
-  "title": "Across the island",
-  "caption": "Three windows light the breakfast table beside the island.",
-  "file": "images/02"
- },
- {
-  "group": "Living",
-  "room": "Kitchen",
-  "title": "The coffee counter",
-  "caption": "A little space at the end of the refrigerator wall, close to the breakfast table.",
-  "file": "images/03"
- },
- {
-  "group": "Living",
-  "room": "Kitchen",
-  "title": "After dusk",
-  "caption": "Small lights inside the upper cabinets pick out the glassware above the counters.",
-  "file": "images/04"
- },
- {
-  "group": "Living",
-  "room": "Breakfast corner",
-  "title": "A seat by the windows",
-  "caption": "A powder blue banquette wraps around a round walnut table.",
-  "file": "images/05"
- },
- {
-  "group": "Living",
-  "room": "Breakfast corner",
-  "title": "Beadboard",
-  "caption": "A closer look at the narrow grooves and painted cap below the cushions.",
-  "file": "images/06"
- },
- {
-  "group": "Living",
-  "room": "Great room",
-  "title": "The great room",
-  "caption": "A dark mantel frames the fireplace against warm white walls.",
-  "file": "images/07"
- },
- {
-  "group": "Living",
-  "room": "Great room",
-  "title": "Pale limestone",
-  "caption": "A quiet stone surround keeps the grain of the wood floor in view.",
-  "file": "images/08"
- },
- {
-  "group": "Living",
-  "room": "Great room",
-  "title": "Fieldstone",
-  "caption": "Irregular blocks bring a rougher texture to the fireplace wall.",
-  "file": "images/09"
- },
- {
-  "group": "Living",
-  "room": "Great room",
-  "title": "Blackthorn Berry",
-  "caption": "An intricate rug brings color down to the floor.",
-  "file": "images/10"
- },
- {
-  "group": "Living",
-  "room": "Study",
-  "title": "The library",
-  "caption": "Two reading chairs face one another across a patterned rug.",
-  "file": "images/11"
- },
- {
-  "group": "Living",
-  "room": "Study",
-  "title": "A dining room instead",
-  "caption": "The same front room, this time arranged around a dining table.",
-  "file": "images/12"
- },
- {
-  "group": "Living",
-  "room": "Study",
-  "title": "Winter light",
-  "caption": "A tree by the front windows gives the study a different glow.",
-  "file": "images/13"
- },
- {
-  "group": "Living",
-  "room": "Home office",
-  "title": "The office",
-  "caption": "A cherry desktop stands out against graphite walls and walnut slats.",
-  "file": "images/14"
- },
- {
-  "group": "Living",
-  "room": "Home office",
-  "title": "Evening light",
-  "caption": "Shelf and task lighting soften the darker walls.",
-  "file": "images/15"
- },
- {
-  "group": "Upstairs",
-  "room": "Loft",
-  "title": "The loft",
-  "caption": "A pair of side windows brings daylight across the seating area.",
-  "file": "images/16"
- },
- {
-  "group": "Upstairs",
-  "room": "Loft",
-  "title": "A closer seat",
-  "caption": "An ottoman and a deeper sofa make room to stretch out by the windows.",
-  "file": "images/17"
- },
- {
-  "group": "Upstairs",
-  "room": "Primary suite",
-  "title": "The bedroom",
-  "caption": "A lilac quilt softens the dark wood of the king-size Thuma Classic Bed and Classic Headboard in Espresso.",
-  "file": "images/18"
- },
- {
-  "group": "Upstairs",
-  "room": "Primary suite",
-  "title": "Tall panels",
-  "caption": "Tall molding frames the artwork above the Espresso headboard.",
-  "file": "images/19"
- },
- {
-  "group": "Upstairs",
-  "room": "Primary suite",
-  "title": "A wash of blush",
-  "caption": "Pale pink walls give the white shelving a soft backdrop.",
-  "file": "images/20"
- },
- {
-  "group": "Upstairs",
-  "room": "Bath and laundry",
-  "title": "Powder blue",
-  "caption": "A white double vanity and a subtle blue wall share the room.",
-  "file": "images/21"
- },
- {
-  "group": "Upstairs",
-  "room": "Bath and laundry",
-  "title": "The laundry",
-  "caption": "White cabinetry frames a folding counter beside the machines.",
-  "file": "images/22"
- },
- {
-  "group": "Details",
-  "room": "Front hall",
-  "title": "The entry",
-  "caption": "White paneling catches the light along the hall.",
-  "file": "images/23"
- },
- {
-  "group": "Details",
-  "room": "Front hall",
-  "title": "Picture frames",
-  "caption": "Taller rectangular panels draw the eye up the wall.",
-  "file": "images/24"
- },
- {
-  "group": "Details",
-  "room": "Front hall",
-  "title": "Along the stairs",
-  "caption": "White trim follows the carpeted stairs beside the fireplace.",
-  "file": "images/25"
- },
- {
-  "group": "Details",
-  "room": "Family foyer",
-  "title": "A place to land",
-  "caption": "Three woven baskets tuck below the white seat. A row of hooks leaves space for bags and hats.",
-  "file": "images/26"
- },
- {
-  "group": "Details",
-  "room": "Powder room",
-  "title": "Blush sprigs",
-  "caption": "A small botanical print above white trim.",
-  "file": "images/27"
- },
- {
-  "group": "Details",
-  "room": "Powder room",
-  "title": "Blue toile",
-  "caption": "A more detailed pattern in a cooler palette.",
-  "file": "images/28"
- },
- {
-  "group": "Details",
-  "room": "Powder room",
-  "title": "Lilac fern",
-  "caption": "A soft fern motif adds a touch of lilac.",
-  "file": "images/29"
- },
- {
-  "group": "Details",
-  "room": "Front door",
-  "title": "Black and glass",
-  "caption": "A dark front door picks up the color of the window frames.",
-  "file": "images/30"
- },
- {
-  "group": "Details",
-  "room": "Front door",
-  "title": "White oak",
-  "caption": "A light wood option against pale brick.",
-  "file": "images/31"
- },
- {
-  "group": "Details",
-  "room": "Front door",
-  "title": "Deep sapele",
-  "caption": "Six solid panels give the entrance a more private feel.",
-  "file": "images/32"
- },
- {
-  "group": "Garden",
-  "room": "Front garden",
-  "title": "The front border",
-  "caption": "A young tree stands to the left of the study. White roses follow the walk and pale brick reaches the eave above the single garage.",
-  "file": "images/33"
- },
- {
-  "group": "Garden",
-  "room": "Front garden",
-  "title": "Summer grasses",
-  "caption": "Coneflowers rise above the soft edge of prairie dropseed.",
-  "file": "images/34"
- },
- {
-  "group": "Garden",
-  "room": "Front garden",
-  "title": "Blush and violet",
-  "caption": "A ribbon of pink flowers and violet spires follows the walk.",
-  "file": "images/35"
- },
- {
-  "group": "Garden",
-  "room": "Front garden",
-  "title": "Limestone and sedge",
-  "caption": "Low slabs repeat the color of the brick in the planting bed.",
-  "file": "images/36"
- },
- {
-  "group": "Garden",
-  "room": "Front garden",
-  "title": "At twilight",
-  "caption": "Warm light marks the path to the front door.",
-  "file": "images/37"
- },
- {
-  "group": "Garden",
-  "room": "Covered deck",
-  "title": "The covered deck",
-  "caption": "A timber railing wraps around the landing where the stairs turn back along the deck.",
-  "file": "images/38"
- },
- {
-  "group": "Garden",
-  "room": "Covered deck",
-  "title": "Looking back",
-  "caption": "The opposite view from the covered seating area.",
-  "file": "images/39"
- },
- {
-  "group": "Garden",
-  "room": "Covered deck",
-  "title": "Beyond the railing",
-  "caption": "An open stretch of lawn leads the eye toward the trees.",
-  "file": "images/40"
- },
- {
-  "group": "Garden",
-  "room": "Back garden",
-  "title": "Spring color",
-  "caption": "A single redbud adds color near the edge of the lawn.",
-  "file": "images/41"
- },
- {
-  "group": "Garden",
-  "room": "Back garden",
-  "title": "Evergreen islands",
-  "caption": "Two groups of evergreens break up the long side border.",
-  "file": "images/42"
- }
+  {
+    "group": "Built-ins",
+    "room": "Front study",
+    "title": "Walnut bookcases",
+    "caption": "Frame the side window with two built-in bookcases. Allow 12 inches of shelf depth over 16-inch-deep base cabinets and fit a brass light above each case.",
+    "file": "images/study"
+  },
+  {
+    "group": "Built-ins",
+    "room": "Breakfast nook",
+    "title": "A paneled window seat",
+    "caption": "Build a white banquette under the windows with a short return along the right wall. Leave a clear path to the deck door on the left.",
+    "file": "images/window-seat"
+  },
+  {
+    "group": "Built-ins",
+    "room": "Family foyer",
+    "title": "Bench and cubbies",
+    "caption": "Fit a painted slab seat over three open cubbies. Run vertical battens up to a single row of white double hooks, clear of the closet door.",
+    "file": "images/cubbies"
+  },
+  {
+    "group": "Paint",
+    "also": "Trim",
+    "room": "Front hall",
+    "title": "Swiss Coffee",
+    "caption": "Carry Benjamin Moore Swiss Coffee OC‑45 through the main rooms. Add recessed panels below a narrow cap and match them to the Extra White SW 7006 trim.",
+    "file": "images/foyer"
+  },
+  {
+    "group": "Paint",
+    "also": "Built-ins",
+    "room": "Home office",
+    "title": "Graphite and walnut",
+    "caption": "Paint both window walls matte graphite. Line the adjoining wall with smoked walnut acoustic slats and add a floating shelf with warm light beneath it.",
+    "file": "images/office"
+  },
+  {
+    "group": "Paint",
+    "room": "Primary closet",
+    "title": "Blush pink",
+    "caption": "Use a soft blush on the exposed walls between the white built-ins. Check the pink under the closet lights before choosing the shade.",
+    "file": "images/blush"
+  },
+  {
+    "group": "Paint",
+    "also": "Trim",
+    "room": "Hall bath",
+    "title": "Powder blue over white",
+    "caption": "Paint the upper walls powder blue and run low white paneling from the tub to the vanity. Keep the ceiling white.",
+    "file": "images/21"
+  },
+  {
+    "group": "Paint",
+    "room": "Laundry",
+    "title": "Blue around the cabinets",
+    "caption": "Repeat the hall bath’s powder blue on the open wall and behind the folding counter. Keep the white cabinets and ceiling as they are.",
+    "file": "images/22"
+  },
+  {
+    "group": "Trim",
+    "room": "Upstairs landing",
+    "title": "Panels at the turn",
+    "caption": "Try a 36-inch cap beside the laundry with one wide panel on the return wall. Stop the trim before the bedroom hallway.",
+    "file": "images/landing"
+  },
+  {
+    "group": "Trim",
+    "room": "Primary suite",
+    "title": "Picture-frame molding",
+    "caption": "Add tall, narrow frames around the windows and a wider frame between them. Paint the molding to match the walls and keep the entire tray ceiling white.",
+    "file": "images/molding"
+  },
+  {
+    "group": "Trim",
+    "room": "Stairwell",
+    "title": "Following the stairs",
+    "caption": "Continue the white wall panels along the slope of the stairs. Set the cap below the dark handrail and turn it around the landing.",
+    "file": "images/down-landing"
+  },
+  {
+    "group": "Trim",
+    "room": "Office bath",
+    "title": "White beadboard",
+    "caption": "Run narrow vertical boards along the vanity wall. End the cap before the shower enclosure and keep the upper wall warm white.",
+    "file": "images/bath-bead"
+  },
+  {
+    "group": "Finishes",
+    "room": "Great room",
+    "title": "Cream limestone",
+    "caption": "Face the lower fireplace surround in pale limestone. Keep the dark wood mantel and paint the wall above it to match the room.",
+    "file": "images/limestone"
+  },
+  {
+    "group": "Finishes",
+    "also": "Trim",
+    "room": "Powder room",
+    "title": "Blush sprigs",
+    "caption": "Pair a small botanical wallpaper print on warm parchment with recessed white panels below. This is the first pattern to sample.",
+    "file": "images/27"
+  },
+  {
+    "group": "Finishes",
+    "room": "Powder room",
+    "title": "Blue toile",
+    "caption": "Try a larger landscape print in blue above a white cap. Check a full repeat beside the mirror to see how the scene wraps the corner.",
+    "file": "images/28"
+  },
+  {
+    "group": "Finishes",
+    "room": "Powder room",
+    "title": "Lilac fern",
+    "caption": "For a softer pattern, pair lilac fern wallpaper with white paneling. Compare the color under the vanity light.",
+    "file": "images/29"
+  },
+  {
+    "group": "Exterior",
+    "room": "Front door",
+    "title": "Six raised panels",
+    "caption": "Replace the glazed door with a solid six-panel design in a dark sapele finish for privacy. Paint the inside face Extra White to match the hall.",
+    "file": "images/32"
+  },
+  {
+    "group": "Exterior",
+    "room": "Front garden",
+    "title": "White roses and spruce",
+    "caption": "Edge the walk with white roses and miniature spruce. Keep the planting below the windows and leave open lawn around the young tree.",
+    "file": "images/33"
+  },
+  {
+    "group": "Exterior",
+    "room": "Front garden",
+    "title": "Prairie grasses",
+    "caption": "For a looser border, weave pink coneflowers through prairie dropseed. Keep the lowest grasses along the walk.",
+    "file": "images/34"
+  },
+  {
+    "group": "Exterior",
+    "room": "Front walk",
+    "title": "Path lighting",
+    "caption": "Place warm, low lights along the path to the porch. Aim the light down onto the walk and planting edge.",
+    "file": "images/37"
+  },
+  {
+    "group": "Exterior",
+    "room": "Deck stairs",
+    "title": "Light at each step",
+    "caption": "Add low, warm lights along the stairs and fit dark grip pads to the treads. Leave a strip of wood visible between pads.",
+    "file": "images/decklight-down"
+  },
+  {
+    "group": "Exterior",
+    "room": "Service gate",
+    "title": "A clear approach",
+    "caption": "Keep the full approach clear for equipment. Start the evergreen screen beyond the swing of both gate leaves, with grass along the house.",
+    "file": "images/garden-approach"
+  },
+  {
+    "group": "Exterior",
+    "room": "Side garden",
+    "title": "Evergreen screening",
+    "caption": "Group narrow evergreens along the shared fence and fill the gaps low down to interrupt sightlines between dogs. Keep the center lawn open.",
+    "file": "images/42"
+  },
+  {
+    "group": "Exterior",
+    "room": "Back garden",
+    "title": "A single redbud",
+    "caption": "Place one small redbud near the far right edge of the lawn as seen from the deck. Leave the view to the woods open.",
+    "file": "images/41"
+  }
 ];

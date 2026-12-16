@@ -1,20 +1,21 @@
 'use strict';
 const el = selector => document.querySelector(selector);
 const pad = n => String(n).padStart(2,'0');
-const images = collection.map((photo,i)=>({...photo,number:pad(i+1)}));
+const categories = item => [item.group,item.also].filter(Boolean).join(' & ');
 const dialog = el('dialog');
-let visible = images;
+let visible = collection;
 let cursor = 0;
 function show(n) {
   cursor = (n+visible.length)%visible.length;
   const current = visible[cursor];
-  el('#area').textContent = current.group+'  /  '+current.room;
+  el('#area').textContent = categories(current)+'  /  '+current.room;
   el('#title').textContent = current.title;
   el('#caption').textContent = current.caption;
-  el('#legend').textContent = current.title;
+  el('#legend').textContent = current.room+' · '+current.title;
+  el('#scope').textContent = current.caption;
   document.querySelectorAll('.count').forEach(c=>c.textContent=pad(cursor+1)+'  /  '+pad(visible.length));
   for (const image of [el('#photo'),el('#full')]) {
-    image.src = current.file+'.jpg?v=32';
+    image.src = current.file+'.jpg';
     image.alt = current.title+'. '+current.caption;
   }
 }
@@ -23,7 +24,7 @@ function openPhoto(i){
   dialog.showModal();
 }
 function filter(group){
-  visible=group==='All'?images:images.filter(p=>p.group===group);
+  visible=group==='All'?collection:collection.filter(p=>p.group===group || p.also===group);
   document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===group)));
   el('#grid').replaceChildren(...visible.map((item,i)=>{
     const button=document.createElement('button');
@@ -31,20 +32,25 @@ function filter(group){
     const thumb = new Image();
     thumb.loading='lazy';
     thumb.alt='';
-    thumb.src=item.file+'-sm.jpg?v=32';
+    thumb.width=600;
+    thumb.height=400;
+    thumb.src=item.file+'-sm.jpg';
     const meta=document.createElement('span');
     meta.className='meta';
-    meta.textContent=item.number+'   /   '+item.room;
+    meta.textContent=item.room+'   /   '+categories(item);
     const name=document.createElement('span');
     name.className='name';
     name.textContent=item.title;
-    button.append(thumb,meta,name);
+    const caption=document.createElement('span');
+    caption.className='summary';
+    caption.textContent=item.caption;
+    button.append(thumb,meta,name,caption);
     button.onclick=()=>openPhoto(i);
     return button;
   }));
   show(0);
 }
-for (const group of ['All',...new Set(images.map(i=>i.group))]) {
+for (const group of ['All',...new Set(collection.map(i=>i.group))]) {
   const button=document.createElement('button');
   button.textContent=group;
   button.onclick=()=>filter(group);
