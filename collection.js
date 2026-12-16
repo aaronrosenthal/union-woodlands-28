@@ -2,8 +2,8 @@ const collection = [
   {
     "group": "Built-ins",
     "room": "Front study",
-    "title": "Walnut bookcases",
-    "caption": "Frame the side window with two built-in bookcases. Allow 12 inches of shelf depth over 16-inch-deep base cabinets and fit a brass light above each case.",
+    "title": "Custom walnut built-ins",
+    "caption": "Fit walnut shelving to the ceiling on both sides of the window. Run one crown across the top, with brass library lights above 12-inch shelves and 16-inch-deep cabinets.",
     "file": "images/study"
   },
   {
@@ -24,8 +24,8 @@ const collection = [
     "group": "Paint",
     "also": "Trim",
     "room": "Front hall",
-    "title": "Swiss Coffee",
-    "caption": "Carry Benjamin Moore Swiss Coffee OC‑45 through the main rooms. Add recessed panels below a narrow cap and match them to the Extra White SW 7006 trim.",
+    "title": "White Dove",
+    "caption": "Use Benjamin Moore White Dove OC-17 on the main walls. Keep the recessed panels, trim and inside face of the six-panel door in Extra White SW 7006.",
     "file": "images/foyer"
   },
   {
@@ -118,8 +118,8 @@ const collection = [
   {
     "group": "Exterior",
     "room": "Front door",
-    "title": "Six raised panels",
-    "caption": "Replace the glazed door with a solid six-panel design in a dark sapele finish for privacy. Paint the inside face Extra White to match the hall.",
+    "title": "Solid sapele door",
+    "caption": "The selected front door has six raised panels, a dark sapele finish and a covered peephole. The solid door keeps the hall private after dark.",
     "file": "images/32"
   },
   {
