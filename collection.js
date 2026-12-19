@@ -2,9 +2,16 @@ const collection = [
   {
     "group": "Built-ins",
     "room": "Front study",
-    "title": "Custom walnut built-ins",
-    "caption": "Fit walnut shelving to the ceiling on both sides of the window. Run one crown across the top, with brass library lights above 12-inch shelves and 16-inch-deep cabinets.",
+    "title": "A recessed bookcase",
+    "caption": "Our first choice for the alcove is two bays of white shelving with walnut backs, paneled cabinets below and a single brass library light. The window wall stays open.",
     "file": "images/study"
+  },
+  {
+    "group": "Built-ins",
+    "room": "Front study",
+    "title": "A walnut writing nook",
+    "caption": "An alternative for the same alcove. Center a shallow walnut desk between the paneled walls, with slim drawers and open space above.",
+    "file": "images/writing-nook"
   },
   {
     "group": "Built-ins",
