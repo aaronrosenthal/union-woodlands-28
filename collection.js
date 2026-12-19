@@ -3,14 +3,14 @@ const collection = [
     "group": "Built-ins",
     "room": "Front study",
     "title": "A recessed bookcase",
-    "caption": "Our first choice fills the alcove with walnut-backed shelves. Black pulls on white cabinet doors echo the kitchen. One brass light spans both bays.",
+    "caption": "Our first choice pairs walnut-backed shelves with black pulls on white cabinets. A brass light spans both bays below a shallow white cove.",
     "file": "images/study"
   },
   {
     "group": "Built-ins",
     "room": "Front study",
     "title": "A walnut writing nook",
-    "caption": "An alternative for the same alcove. Center a shallow walnut desk between the paneled walls, with slim drawers and open space above.",
+    "caption": "An alternative for the same alcove. Center a slim walnut desk between the paneled walls and carry the white cove around the recess.",
     "file": "images/writing-nook"
   },
   {
@@ -32,7 +32,7 @@ const collection = [
     "also": "Trim",
     "room": "Front hall",
     "title": "White Dove",
-    "caption": "Use Benjamin Moore White Dove OC-17 on the main walls. Keep the recessed panels, trim and inside face of the six-panel door in Extra White SW 7006.",
+    "caption": "Use Benjamin Moore White Dove OC-17 on the main walls. Keep the panels, single cove and inside face of the door in Extra White SW 7006.",
     "file": "images/foyer"
   },
   {
@@ -40,7 +40,7 @@ const collection = [
     "also": "Built-ins",
     "room": "Home office",
     "title": "Graphite and walnut",
-    "caption": "Paint both window walls matte graphite. Line the adjoining wall with smoked walnut acoustic slats and add a floating shelf with warm light beneath it.",
+    "caption": "Paint both window walls matte graphite. Run the smoked walnut slats up to the plain ceiling and light the floating shelf from below.",
     "file": "images/office"
   },
   {
@@ -76,7 +76,7 @@ const collection = [
     "group": "Trim",
     "room": "Primary suite",
     "title": "Picture-frame molding",
-    "caption": "Add tall, narrow frames around the windows and a wider frame between them. Paint the molding to match the walls and keep the entire tray ceiling white.",
+    "caption": "Add tall, narrow frames around the windows and a wider frame between them. Match the frames to the walls. Leave the white tray ceiling plain so its step casts a single shadow.",
     "file": "images/molding"
   },
   {
@@ -97,7 +97,7 @@ const collection = [
     "group": "Finishes",
     "room": "Great room",
     "title": "Cream limestone",
-    "caption": "Face the lower fireplace surround in pale limestone. Keep the dark wood mantel and paint the wall above it to match the room.",
+    "caption": "Face the lower fireplace surround in pale limestone. Keep the dark wood mantel and wrap a simple white cove around the chimney.",
     "file": "images/limestone"
   },
   {

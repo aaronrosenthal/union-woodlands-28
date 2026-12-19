@@ -15,7 +15,7 @@ function show(n) {
   el('#scope').textContent = current.caption;
   document.querySelectorAll('.count').forEach(c=>c.textContent=pad(cursor+1)+'  /  '+pad(visible.length));
   for (const image of [el('#photo'),el('#full')]) {
-    image.src = current.file+'.jpg?v=38';
+    image.src = current.file+'.jpg?v=39';
     image.alt = current.title+'. '+current.caption;
   }
 }
@@ -34,7 +34,7 @@ function filter(group){
     thumb.alt='';
     thumb.width=600;
     thumb.height=400;
-    thumb.src=item.file+'-sm.jpg?v=38';
+    thumb.src=item.file+'-sm.jpg?v=39';
     const meta=document.createElement('span');
     meta.className='meta';
     meta.textContent=item.room+'   /   '+categories(item);
