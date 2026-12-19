@@ -3,7 +3,7 @@ const collection = [
     "group": "Built-ins",
     "room": "Front study",
     "title": "A recessed bookcase",
-    "caption": "Our first choice for the alcove is two bays of white shelving with walnut backs, paneled cabinets below and a single brass library light. The window wall stays open.",
+    "caption": "Our first choice fills the alcove with walnut-backed shelves. Black pulls on white cabinet doors echo the kitchen. One brass light spans both bays.",
     "file": "images/study"
   },
   {
@@ -126,7 +126,7 @@ const collection = [
     "group": "Exterior",
     "room": "Front door",
     "title": "Solid sapele door",
-    "caption": "The selected front door has six raised panels, a dark sapele finish and a covered peephole. The solid door keeps the hall private after dark.",
+    "caption": "Pair six raised sapele panels with a chrome handleset and a covered peephole. The solid door keeps the hall private after dark.",
     "file": "images/32"
   },
   {
